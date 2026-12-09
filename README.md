@@ -47,7 +47,7 @@ interested in building useful digital products.
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,codeigniter" alt="Backend technologies"/>
+  <img src="https://skillicons.dev/icons?i=php,laravel" alt="Backend technologies"/>
 </p>
 
 ### Database
